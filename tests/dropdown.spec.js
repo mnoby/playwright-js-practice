@@ -16,22 +16,22 @@ test.beforeEach(async ({ page }) => {
 
 test("The user can sort the price from low to high", async ({ page }) => {
  await page.locator("data-test=product-sort-container").selectOption("lohi");
- await expect(page.locator("data-test=active-option")).toContainText('Price (low to high)')
+ await expect(page.locator("data-test=active-option")).toContainText('Price (low to high)');
 
 });
 
 test("The user can sort the price from high to low", async ({ page }) => {
- await page.locator("data-test=product-sort-container").selectOption("hilo")
- await expect(page.locator("data-test=active-option")).toContainText('Price (high to low)')
+ await page.locator("data-test=product-sort-container").selectOption("hilo");
+ await expect(page.locator("data-test=active-option")).toContainText('Price (high to low)');
 
 });
 
 test("The user can sort the product by ascending", async ({ page }) => {
- await page.locator("data-test=product-sort-container").selectOption("az")
- await expect(page.locator("data-test=active-option")).toContainText('Name (A to Z)')
+ await page.locator("data-test=product-sort-container").selectOption("az");
+ await expect(page.locator("data-test=active-option")).toContainText('Name (A to Z)');
 });
 
 test("The user can sort the product by descending", async ({ page }) => {
-await page.locator("data-test=product-sort-container").selectOption("za")
-await expect(page.locator("data-test=active-option")).toContainText('Name (Z to A)')
+await page.locator("data-test=product-sort-container").selectOption("za");
+await expect(page.locator("data-test=active-option")).toContainText('Name (Z to A)');
 });
